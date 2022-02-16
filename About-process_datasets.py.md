@@ -12,7 +12,7 @@ dials.refine refined_static.expt refined_static.refl detector.fix=distance scan_
 dials.integrate refined.expt refined.refl nproc=$nproc
 ```
 
-In order to make this more reproducable I wrote a Python script `process_datasets.py` that reads a JSON file with options and image paths and then runs the DIALS commands and reorganises the output by grid and crystal (this is useful when you make a typo in the dataset name for 1 crystal in the middle of a series). The easiest way to run is with Python from a DIALS installation as it imports from libtbx and dxtbx.
+In order to make this more reproducible I wrote a Python script `process_datasets.py` that reads a JSON file with options and image paths and then runs the DIALS commands and reorganises the output by grid and crystal (this is useful when you make a typo in the dataset name for 1 crystal in the middle of a series). The easiest way to run is with Python from a DIALS installation as it imports from libtbx and dxtbx.
 
 The script isn't very user friendly. The idea was to separate dataset specific parameters from the actual commands rather than make it easy to use as there are only 2 users and one of them is the author. If others would find it useful then I can probably make it more user friendly! 
 
