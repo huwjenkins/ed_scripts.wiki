@@ -1,6 +1,6 @@
 ## Introduction
 
-Here are some processing instructions for the datasets of the σ-Alkane Complex [Rh(NBA)(dcpe)][B(ArSF5)4] available [on zenodo](https://zenodo.org/record/5760938). This is `[1-NBA][S-BArF4].tar.xz`
+Here are some processing instructions for the datasets of the σ-alkane Complex [Rh(NBA)(dcpe)][B(ArSF5)4] available [on zenodo](https://zenodo.org/record/5760938). This is `[1-NBA][S-BArF4].tar.xz`
 
 For these notes I used DIALS 3 from the main branch on Linux. 
 
@@ -36,7 +36,7 @@ Run `process_datasets.py datasets.json` with the following `datasets.json`:
 }
 ```
 
-"LD33E_h" was an internal sample name. This will run process 2 datasets in parallel using 4 cores for each dataset in the steps in DIALS that can use multiple CPUs. You should adjust `njobs` and `ncores` for your workstation. 
+"LD33E_h" was an internal sample name. This will process 2 datasets in parallel using 4 cores for each dataset in the steps in DIALS that can use multiple CPUs. You should adjust `njobs` and `ncores` for your workstation. 
 
 You should see a couple of datasets index to a different triclinic cell:
 
