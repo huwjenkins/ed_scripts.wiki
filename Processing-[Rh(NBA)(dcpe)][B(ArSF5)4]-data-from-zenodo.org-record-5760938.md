@@ -120,6 +120,8 @@ To try to get all datasets indexed to match grid4/xtal003 and grid4/xtal004 we c
 ```
 {"parameters":{
                "sample":"LD33E_h",
+               "njobs":2,
+               "nproc":4,
                "spacegroup":"P2",
                "import":"goniometer.axes=1,0,0 distance=958.5 panel.pedestal=-64",
                "generate_mask":"untrusted.circle='1031 1023 50' untrusted.polygon='0 1010 600 1010 976 1004 988 998 986 1044 978 1041 650 1051 0 1051'",
