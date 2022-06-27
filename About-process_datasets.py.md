@@ -27,6 +27,7 @@ Here's a skeleton `datasets.json` file to edit:
                 "import":"goniometer.axes=1,0,0 distance=958.5 panel.pedestal=-64",
                 "generate_mask":"untrusted.circle='1031 1023 50' untrusted.polygon='0 1010 600 1010 976 1004 988 998 986 1044 978 1041 650  1051 0 1051'",
                 "search_beam":true,
+                "find_rotation_axis":"global_search=False",
                 "find_spots":"d_min=0.8",
                 "index":"detector.fix=distance",
                 "refine":"detector.fix=distance",
