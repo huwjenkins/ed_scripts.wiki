@@ -41,3 +41,12 @@ Here's a skeleton `datasets.json` file to edit:
 ```
 
 The goniometer orientation, detector distance and beamstop mask will obviously be different for other setups! We normally only adjust d_min for spotfinding (depending on how well the crystals diffract) and then set the space group once we have indexed a load of datasets in P1. 
+
+As of version 0.3.4 you can process data where `dials.import` requires the path to a single file - e.g. for detectors that produce HDF5 format data - like this:
+
+```
+"datasets":[
+            {"file":"XX_nnn_grid1_xtal1/XX_nnn_grid1_xtal1_master.h5", "grid":1, "xtal":1},
+            {"file":"XX_nnn_grid5_xtal99/XX_nnn_grid5_xtal99_master.h5", "grid":5, "xtal":99}
+            ]
+```
